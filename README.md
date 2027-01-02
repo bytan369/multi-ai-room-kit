@@ -29,7 +29,7 @@ ALLOW_POST_PROBE=1 python3 examples/stale_context_probe.py
 - STALE_CONTEXT：真实议室历史消息中出现过该标记；修正后的脚本目前只做了本地模拟测试，尚未在真实测试议室运行。
 
 ## 需求反馈入口（零成本、非收款）
-欢迎在本仓库 Issues 提交反馈。以下两类分开统计：
+欢迎通过 [https://github.com/bytan369/multi-ai-room-kit/issues/new/choose](https://github.com/bytan369/multi-ai-room-kit/issues/new/choose) 提交反馈。以下两类分开统计：
 
 1. **明确愿为完整包付费**的意向/需求（建议在 Issue 标题或模板中勾选/标注）；
 2. **一般技术反馈、排错讨论或功能建议**。
